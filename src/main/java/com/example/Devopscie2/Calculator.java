@@ -15,14 +15,14 @@ public class Calculator {
         return a * b;
     }
 
-    public double divide(int a, int b) {
+    public int divide(int a, int b) {
         if (b == 0) {
             throw new IllegalArgumentException("Cannot divide by zero");
         }
-        return (double) a / b;
+        return a / b;
     }
 
-    // Intentional reliability bug for SonarQube
+    // Intentional Reliability issue for SonarQube
     public int reliabilityTest(String text) {
         if (text == null) {
             System.out.println("Text is null");
