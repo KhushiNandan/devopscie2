@@ -22,12 +22,17 @@ public class Calculator {
         return a / b;
     }
 
-    // Intentional Reliability issue for SonarQube
-    public int reliabilityTest(String text) {
-        if (text == null) {
-            System.out.println("Text is null");
-        }
+    // Intentional Code Smell
+    public boolean isPositive(int number) {
 
-        return text.length();
+        if (number > 0) {
+            return true;
+        } else if (number < 0) {
+            return false;
+        } else if (number > 0) {
+            return true;
+        } else {
+            return false;
+        }
     }
 }
