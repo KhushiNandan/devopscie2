@@ -16,19 +16,11 @@ public class Calculator {
     }
 
     public double divide(int a, int b) {
-        if (b == 0) {
-            throw new IllegalArgumentException("Cannot divide by zero");
-        }
         return (double) a / b;
     }
 
-    // Intentional code smell for SonarQube testing
-    public void codeSmellTest() {
-        int a = 10;
-        int b = 20;
-        int c = 30;
-
-        System.out.println(a);
+    // Intentional reliability issue
+    public int reliabilityTest(String text) {
+        return text.length();
     }
-
 }
