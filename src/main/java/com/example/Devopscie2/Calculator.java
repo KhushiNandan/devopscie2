@@ -1,3 +1,4 @@
+
 package com.example.Devopscie2;
 
 public class Calculator {
@@ -20,4 +21,14 @@ public class Calculator {
         }
         return (double) a / b;
     }
+
+    // Intentional code smell for SonarQube testing
+    public void codeSmellTest() {
+        int a = 10;
+        int b = 20;
+        int c = 30;
+
+        System.out.println(a);
+    }
+
 }
